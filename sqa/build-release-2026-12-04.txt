@@ -1,0 +1,10 @@
+  SEDESLABORATORIO -> C:\Users\Usuario\OneDrive\Desktop\SEDESLABORATORIO\bin\Release\net8.0\SEDESLABORATORIO.dll
+  SiLab.Tests -> C:\Users\Usuario\OneDrive\Desktop\SEDESLABORATORIO\tests\SiLab.Tests\bin\Release\net8.0\SiLab.Tests.dll
+
+Compilación correcta.
+    0 Advertencia(s)
+    0 Errores
+
+Tiempo transcurrido 00:00:01.44
+
+Hay actualizaciones de carga de trabajo disponibles. Ejecute "dotnet workload list" para obtener más información.
